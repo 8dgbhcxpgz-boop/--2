@@ -39,7 +39,7 @@ Specifications and test cases are not evidence of a passed generation. Identity 
 - Prompt-only generations have shown identity drift, synthetic hair/skin, and repeated composition templates. These remain documented failures.
 - A source-image editing route has been identified in one ChatGPT tool environment, but service initialization failed during testing. This does not establish that Gemini or Muse can or cannot edit the source image.
 - Precise head/body proportion editing and cross-platform identity preservation remain unvalidated.
-- The standalone repository migration has not been completed; this package remains inside the existing Skill collection repository.
+- The package has been copied into the standalone repository `8dgbhcxpgz-boop/--2`; the original source folder remains in the source repository as a backup.
 
 ## Important limitation
 This repository is a set of instructions, reference material, and tests—not a model, image-generation engine, or cross-platform plugin. Actual output quality depends on each host's models, image inputs, tools, context limits, and configuration.
