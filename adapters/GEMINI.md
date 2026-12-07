@@ -23,3 +23,7 @@ This guide configures the Female Visual Director package as a Gemini Gem. Gemini
 
 ## First-run verification
 Run Test 8 (Identity-first minimal edit) only if Gemini offers an actual source-image edit path. Otherwise mark it **unsupported in this configuration**, not failed due to the character design. Then run Tests 1–4 only after identity anchoring has been established.
+
+## Master image handling
+
+The canonical repository image is `references/MASTER_FACE.jpg`. Upload that actual image file to the Gem's knowledge/reference area if Gemini supports image knowledge in the current account, and also attach it in the active conversation for identity-critical tasks. Verify that Gemini can inspect the image; a URL in the instructions is not proof that the pixels were loaded. If it cannot access the image from the repository, ask the user to attach it directly. The first image is the identity master; all other supplied images are supporting pose/profile/body references only.

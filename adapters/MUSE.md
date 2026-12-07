@@ -38,3 +38,7 @@ Mark each capability as **available and verified**, **available but unverified**
 ## Official references
 - Meta Help Center: "How to get started with Muse" — https://www.meta.com/help/superintelligence/1331373868832401/
 - Meta Help Center: "How Muse works with skills" — https://www.meta.com/en-gb/help/superintelligence/2797651547267109/
+
+## Master image handling
+
+The canonical repository image is `references/MASTER_FACE.jpg`. Upload that actual image into the same Muse conversation or project workspace; do not assume Muse will fetch image pixels from a public GitHub URL. Ask Muse to confirm it can inspect the image before relying on it. If it cannot, attach the image directly. The first approved image is the identity master; other supplied images are supporting pose/profile/body references only.

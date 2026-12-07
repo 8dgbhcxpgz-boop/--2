@@ -43,3 +43,11 @@ Specifications and test cases are not evidence of a passed generation. Identity 
 
 ## Important limitation
 This repository is a set of instructions, reference material, and tests—not a model, image-generation engine, or cross-platform plugin. Actual output quality depends on each host's models, image inputs, tools, context limits, and configuration.
+
+## Canonical master image
+
+The intended canonical identity image path is `references/MASTER_FACE.jpg`. It must be uploaded as an actual image file; a Markdown description or placeholder is not a substitute. Until that file is present and verified, the repository does **not** contain the master image and each platform must ask the user to attach it in its own workspace.
+
+The first image in the user's approved six-image reference set is the identity master. Other images are supporting pose/profile/body references only. Do not blend them or treat them as equal-weight face references.
+
+Because this repository is public, the master image and all other committed files are publicly accessible. Upload the master only with the user's explicit understanding of that exposure.

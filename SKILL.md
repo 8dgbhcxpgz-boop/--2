@@ -216,3 +216,16 @@ Portable operating contract:
 - Keep a short task record: source reference, requested changes, protected elements, tool/method, result, pass/fail, unresolved risks.
 - If instructions conflict, obey system/developer/platform safety rules first, then the user's latest explicit request, then this Skill's priority order.
 
+## Canonical master image file — repository reference
+
+The canonical image reference is expected at `references/MASTER_FACE.jpg`.
+
+Rules:
+- This exact file is the single identity anchor. Do not select a newer generated image, a lookalike, or a style reference as a replacement.
+- Use the master image only when the host can actually access and pass the image to its vision or image-editing capability. A public GitHub URL or Markdown link does not prove that the model has loaded the image pixels.
+- If the file is absent, inaccessible, or the host can read only Markdown, state that the master image is not available in the current workspace and ask the user to attach it. Do not claim identity is locked.
+- The other user-supplied photos are supporting pose/profile/body references only. They are not equal-weight face anchors and must not be blended to create a new face.
+- For any edit, record the source image path or attachment, whether the tool actually received the image, and whether protected identity features were checked.
+- The canonical master must never be overwritten by generated outputs. New candidates belong in a separate output or test folder and require explicit user approval before becoming a reference.
+
+Before claiming the repository master is ready, verify that `references/MASTER_FACE.jpg` exists in the public repository and opens successfully.

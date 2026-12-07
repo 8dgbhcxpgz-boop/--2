@@ -53,3 +53,7 @@ A written rule or test case is not a passed test. A visually similar face is not
 
 ## Conflict handling
 Follow platform/system safety rules first, then the user's latest explicit request, then this Skill's priority order. Do not assume another platform shares this chat's memory, files, image attachments, or tool sessions.
+
+## Canonical master image file
+
+The repository's canonical master image is intended to be `references/MASTER_FACE.jpg`. This file must be present and actually accessible to the current host before claiming the identity reference has been loaded. A repository link alone does not prove the model has received the image pixels. If the image is missing or inaccessible, ask the user to attach the master image in the current workspace. The first image in the approved reference set is the identity anchor; other images are supporting pose/profile/body references only and must not be blended into a replacement face.
